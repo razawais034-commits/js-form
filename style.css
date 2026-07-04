@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* Animated Black + Golden Background */
+    background: linear-gradient(135deg, #000000, #1a1a1a, #000000);
+    background-size: 400% 400%;
+    /* animation: bgMove 8s ease infinite; */
+}
+
+/* Background Animation */
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* FORM BOX */
+.form{
+    width:450px;
+    padding:30px;
+
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid #c8a45d;
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 15px rgba(200,164,93,0.4),
+        0 0 5px rgba(200,164,93,0.2);
+}
+
+/* TITLE */
+.form::before{
+    content:"login Form";
+    display:block;
+    text-align:center;
+
+    font-size:24px;
+    font-weight:bold;
+
+    color:#c8a45d;
+    margin-bottom:25px;
+    letter-spacing:1px;
+}
+
+/* INPUT BOX STYLE (BOX TYPE) */
+.form input{
+    width:100%;
+    height:45px;
+
+    margin-bottom:15px;
+    padding:10px;
+
+    background: rgba(0,0,0,0.4);
+
+    border:1px solid rgba(149, 253, 13, 0.6);
+    border-radius:6px;
+
+    color:white;
+    outline:none;
+
+    transition:0.3s;
+}
+
+/* PLACEHOLDER */
+.form input::placeholder{
+    color:#b8b8b8;
+}
+
+/* INPUT FOCUS GLOW */
+.form input:focus{
+    border:1px solid #40ea0c;
+    box-shadow:0 0 10px rgba(255, 0, 0, 0.3);
+    transform: scale(1.02);
+}
+
+/* BUTTON */
+.form button{
+    width:100%;
+    height:45px;
+
+    background:transparent;
+    border:1px solid #25eb0b;
+
+    color:#0fda0f;
+    cursor:pointer;
+
+    transition:0.3s;
+    font-weight:bold;
+    border-radius:6px;
+}
+
+/* BUTTON HOVER */
+.form button:hover{
+    background:#c8a45d;
+    color:black;
+    transform: scale(1.03);
+    box-shadow:0 0 15px rgba(200,164,93,0.4);
+}
+
+/* #c8a45d */
